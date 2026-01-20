@@ -1,0 +1,1 @@
+obsidian://open?vault=Targets_Nots&file=Rebort
